@@ -9,3 +9,8 @@ Here's some interesting links:
 * [Dogescript Tutorials](Tutorials)
 * [Projects made _with_ Dogescript](Projects)
 * [Utilities made _for_ Dogescript](Utilities)
+
+# Community hubs
+
+* [slack dogescript.slack.com](https://dogescript.slack.com/messages)
+* [gitter.im](https://gitter.im/dogescript/dogescript)
